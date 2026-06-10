@@ -1,0 +1,50 @@
+cff-version: 1.2.0
+message: "If you use this repository, please cite the original paper."
+title: "Scaling Rectified Flow Transformers for High-Resolution Image Synthesis"
+type: software
+authors:
+  - family-names: Liu
+    given-names: Minghao
+repository-code: "https://github.com/StaryMoon/Stable-Diffusion-3-Unofficial"
+license: MIT
+preferred-citation:
+  type: article
+  title: "Scaling Rectified Flow Transformers for High-Resolution Image Synthesis"
+  authors:
+    - family-names: Esser
+      given-names: Patrick
+    - family-names: Kulal
+      given-names: Sumith
+    - family-names: Blattmann
+      given-names: Andreas
+    - family-names: Entezari
+      given-names: Rahim
+    - family-names: Müller
+      given-names: Jonas
+    - family-names: Saini
+      given-names: Harry
+    - family-names: Levi
+      given-names: Yam
+    - family-names: Lorenz
+      given-names: Dominik
+    - family-names: Sauer
+      given-names: Axel
+    - family-names: Boesel
+      given-names: Frederic
+    - family-names: Podell
+      given-names: Dustin
+    - family-names: Dockhorn
+      given-names: Tim
+    - family-names: English
+      given-names: Zion
+    - family-names: Lacey
+      given-names: Kyle
+    - family-names: Goodwin
+      given-names: Alex
+    - family-names: Marek
+      given-names: Yannik
+    - family-names: Rombach
+      given-names: Robin
+  journal: "arXiv preprint arXiv:2403.03206"
+  year: 2024
+  url: "https://arxiv.org/abs/2403.03206"
